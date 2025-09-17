@@ -1,0 +1,178 @@
+:root {
+    --fb-blue: #3b5998;
+    --fb-blue-dark: #2e4776;
+    --page-bg: #3b5998;
+    --text: #222;
+    --muted: #666;
+  }
+  
+  /* Genel ayarlar */
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--page-bg);
+    color: var(--text);
+  }
+  
+  /* Topbar */
+  .topbar {
+    background: var(--fb-blue-dark);
+    padding: 15px 0;
+    box-shadow: 0 1px 0 rgba(0, 0, 0, 0.2);
+  }
+  
+  .topbar-inner {
+    max-width: 980px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 12px;
+  }
+  
+  /* Logo */
+  .logo img {
+    height: 40px;
+    display: block;
+  }
+  
+  /* Menü linkleri */
+  .top-links a {
+    color: #dceeff;
+    text-decoration: none;
+    margin: 0 6px;
+    font-size: 14px;
+  }
+  
+  /* Container */
+  .container {
+    max-width: 980px;
+    margin: 20px auto;
+    display: flex;
+    gap: 20px;
+    padding: 0 12px;
+  }
+  
+  /* Sol panel */
+  .left-panel {
+    width: 220px;
+  }
+  
+  .login-box {
+    background: #f4f7fb;
+    border: 1px solid #aac0e1;
+    padding: 12px;
+    font-size: 14px;
+    border-radius: 3px;
+  }
+  
+  .login-box h3 {
+    margin-bottom: 10px;
+    color: var(--fb-blue-dark);
+  }
+  
+  .login-box label {
+    display: block;
+    margin-top: 8px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  
+  .login-box input {
+    width: 100%;
+    padding: 6px;
+    margin-top: 4px;
+    border: 1px solid #cbdcf0;
+    border-radius: 2px;
+  }
+  
+  /* Butonlar */
+  .btn {
+    display: inline-block;
+    padding: 6px 12px;
+    margin-top: 10px;
+    border: 1px solid #667fbd;
+    background: #e7eefb;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  
+  .btn.primary {
+    background: var(--fb-blue);
+    color: white;
+    border-color: var(--fb-blue-dark);
+  }
+  
+  /* Ana içerik */
+  .main-box {
+    flex: 1;
+    background: white;
+    border: 1px solid #cfdbe9;
+    padding: 20px;
+    border-radius: 2px;
+    box-shadow: 0 2px 0 rgba(0, 0, 0, 0.05);
+  }
+  
+  .welcome {
+    text-align: center;
+    margin-bottom: 10px;
+  }
+  
+  .intro {
+    text-align: center;
+    color: var(--muted);
+  }
+  
+  .cta {
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  /* Footer */
+  .site-footer {
+    max-width: 980px;
+    margin: 20px auto;
+    text-align: center;
+    color: #dfe9ff;
+    font-size: 13px;
+  }
+  
+  /* Mesaj kutuları */
+  .alert {
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 3px;
+    text-align: center;
+    font-size: 14px;
+  }
+  
+  .alert.success {
+    background: #4caf50;
+    color: white;
+  }
+  
+  .alert.error {
+    background: #f44336;
+    color: white;
+  }
+  
+  .alert.info {
+    background: #2196f3;
+    color: white;
+  }
+  
+  /* Responsive */
+  @media (max-width: 720px) {
+    .container {
+      flex-direction: column;
+    }
+    .left-panel {
+      width: 100%;
+    }
+  }

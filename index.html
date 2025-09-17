@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thefacebook 2004 Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#" class="logo">
+        <<img src="images/logo.png" alt="Thefacebook Logo">
+      </a>
+      <nav class="top-links">
+        <a href="#">Ana Sayfa</a>
+        <a href="#">Hakkında</a>
+        <a href="#">İletişim</a>
+      </nav>
+    </div>
+  </header>
+  <!-- İçerik -->
+  <div class="container">
+    <!-- Sol panel: Login -->
+    <aside class="left-panel">
+      <div class="login-box">
+        <h3>Giriş Yap</h3>
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Email adresi">
+        <label for="password">Şifre:</label>
+        <input type="password" id="password" placeholder="Şifre">
+        <button class="btn primary" onclick="login()">Giriş Yap</button>
+      </div>
+    </aside>
+
+    <!-- Sağ panel: Ana içerik -->
+    <main class="main-box">
+      <h1 class="welcome">Welcome to Thefacebook</h1>
+      <p class="intro">Eski Facebook'un nostaljik sürümünü yeniden yaşayın.</p>
+      <div class="cta">
+        <button class="btn" onclick="register()">Kayıt Ol</button>
+      </div>
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Thefacebook © 2004 - Tüm Hakları Saklıdır</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
